@@ -29,6 +29,7 @@ Alternativa ao passo 5.
 1. Turma
 2. Professores
 3. Carga horária
+4. Nome da Disciplina
 
 
 ### REGRAS-DE-NEGOCIO
