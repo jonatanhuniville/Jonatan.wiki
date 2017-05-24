@@ -10,7 +10,7 @@ Efetuar cadastro de responsável do aluno no sistema
 1. Cadastro do aluno previamente executado
 
 ### FLUXO-PRINCIPAL
-1. Acessar o Link "Cadastro do Aluno"
+1. Acessar o Link "consulta do Aluno"
 2. Sistema mostra consulta do aluno
 3. Usuário clica no campo de busca e digita o nome do aluno
 4. Usuário clica no aluno desejado
