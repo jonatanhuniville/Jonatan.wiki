@@ -32,6 +32,7 @@ Alternativa ao passo 5.
 3. Graduação da turma
 4. Sala
 5. Período
+6. Código
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Valida preenchimento de todos os campos
