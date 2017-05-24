@@ -34,4 +34,4 @@ Alternativa ao passo 5.
 5. Período
 
 ### REGRAS-DE-NEGOCIO
-1. R1 - Valida preenchimento dos campos obrigatórios
+1. R1 - Valida preenchimento de todos os campos
