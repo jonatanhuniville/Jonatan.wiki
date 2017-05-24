@@ -28,6 +28,7 @@ Alternativa ao passo 5.
 
 1. Turma
 2. Professores
+3. Carga horária
 
 
 ### REGRAS-DE-NEGOCIO
