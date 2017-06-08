@@ -12,11 +12,17 @@
 
 ## Acadêmico 
 -[Enturmar Aluno](Enturmar-Aluno)
+
 -[Transferência de  Aluno](Transferência-Aluno)
+
 -[Digitar notas das provas](DigitarNotas-Provas)
+
 -[Digitar notas dos trabalhos](DigitarNotas-Trabalhos)
--[Consulta de notas](Enturmar-Aluno)
--[Marcar Avaliações](Enturmar-Aluno)
+
+-[Consulta de notas](Consulta-Notas)
+
+-[Marcar Avaliações](Marcar-Avaliações)
+
 ## Cadastro
 
 ## Financeiro
