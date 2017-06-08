@@ -34,9 +34,9 @@ Alternativa ao passo X
 3. (Campo 3)
 
 ### ESTRUTURA DE DADOS
-**(Entidade 1)**
-1.[ALUNO] (Cadastrar_Aluno)
-2. [Turma] (Cadastrar_Turma)
+**(Enturmação de Alunos)**
+1. Aluno
+2. Turma
 3. Data e Hora
 4. Usuário
 
