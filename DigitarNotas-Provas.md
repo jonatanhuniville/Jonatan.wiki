@@ -37,4 +37,4 @@ Alternativa ao passo 5
 4. Avaliação
 
 ### REGRAS-DE-NEGOCIO
-1. RN1 - Validar Trabalho ou Avaliação já com a nota 
+1. RN1 - Validar Avaliação já com a nota 
