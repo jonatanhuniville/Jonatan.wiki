@@ -25,7 +25,7 @@ Alternativa ao passo 4.
 
 
 ### ESTRUTURA DE DADOS
-**(Consultar Notas de Avaliações ou Trabalhos)**
+**(Transferência de Alunos)**
 1. Aluno
 2. Turma
 
