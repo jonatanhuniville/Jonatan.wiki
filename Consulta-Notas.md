@@ -12,7 +12,7 @@ Consultar a notas das avaliações/trabalhos
 1. Ter Executado [Cadastrar Aluno] (Cadastrar-Aluno)
 2. Ter Executado [Cadastrar Turma] (Cadastrar Turma)
 3. Ter Executado [Cadastrar Notas das Avaliações] (Cadastrar Notas das Avaliações)
-5. Ter Executado [Cadastrar Notas dos Trabalhos (Cadastrar Notas dos Trabalhos)
+4. Ter Executado [Cadastrar Notas dos Trabalhos (Cadastrar Notas dos Trabalhos)
 
 ### FLUXO-PRINCIPAL
 1. Acessar o Link "Consultar Notas"
