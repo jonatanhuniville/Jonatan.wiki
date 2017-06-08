@@ -23,7 +23,7 @@ Consultar a notas das avaliações/trabalhos
 6. Usuário seleciona a opção finalizar
 
 ### FLUXOS ALTERNATIVOS
-Alternativa ao passo 12.
+Alternativa ao passo x
 1. Usuário não preencheu os campos obrigatórios
 2. Valida RN1
 3. Mensagem "Deve preencher os campos obrigatórios"
