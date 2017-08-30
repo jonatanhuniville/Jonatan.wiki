@@ -1,14 +1,14 @@
-ATORES
+### ATORES
 
 1. Secretaria
 2. Professor
 
-PRÉ-CONDIÇÕES
+### PRÉ-CONDIÇÕES
 
 Cadastro prévio das Turmas
 Cadastro prévio da secretária ou professor
 
-FLUXO-PRINCIPAL
+### FLUXO-PRINCIPAL
 
 1. Acessar o Link Mapa Avaliações
 2. Sistema mostra Consulta de Avaliações
@@ -19,7 +19,7 @@ FLUXO-PRINCIPAL
 7. Sistema valida as regras de negocio
 8. Sistema exibe cadastro de Avaliação efetuado com sucesso
 
-FLUXOS ALTERNATIVOS
+### FLUXOS ALTERNATIVOS
 
 Alternativa ao passo 5.
 
@@ -27,7 +27,7 @@ Usuário não preencheu todos os campos
 Valida RN1
 Mensagem "Deve preencher todos os campos
 
-ESTRUTURA DE DADOS
+### ESTRUTURA DE DADOS
 
 Turma
 Professor
@@ -35,6 +35,6 @@ Data
 Nome da Disciplina
 Assunto
 
-REGRAS-DE-NEGOCIO
+### REGRAS-DE-NEGOCIO
 
 R1 - Valida preenchimento de todos os campos
