@@ -29,11 +29,11 @@ Mensagem "Deve preencher todos os campos
 
 ### ESTRUTURA DE DADOS
 
-Turma
-Professor
-Data
-Nome da Disciplina
-Assunto
+1.Turma
+2.Professor
+3.Data
+4.Nome da Disciplina
+5.Assunto
 
 ### REGRAS-DE-NEGOCIO
 
