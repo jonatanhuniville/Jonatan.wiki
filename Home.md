@@ -10,7 +10,8 @@
 
 -[Cadastrar Turma](Cadastrar-Turma)
 
-## Acadêmico 
+
+ ## Acadêmico 
 -[Enturmar Aluno](Enturmar-Aluno)
 
 -[Transferência de  Aluno](Transferência-Aluno)
@@ -23,10 +24,31 @@
 
 -[Marcar Avaliações](Marcar-Avaliações)
 
-## Cadastro
 
-## Financeiro
+ ## Financeiro
+-[Consultar Pendencia](Consultar-Pendencia)
 
-## Acadêmico
+-[Pagamento de Mensalidade](Pagamento-Mensalidade)
 
-## Relatório
+-[Pagamento de Contas](Pagamento-Contas)
+
+-[Pagamento de Multa Biblioteca](Pagamento-Multa-Biblioteca)
+
+-[Emissão Comprovante de Pagamento](Emissao-Comprovante)
+
+ ## Relatório
+-[Emitir relatório de Alunos](Emitir-Relatorio-Alunos)
+
+-[Emitir relatório de Disciplinas](Emitir-Relatorio-Disciplinas)
+
+-[Emitir relatório de Pagamentos](Emitir-Relatorio-Pagamentos)
+
+-[Emitir relatório de Pendencias](Emitir-Relatorio-Pendencias)
+
+-[Emitir relatório de Alunos Aprovados](Emitir-Relatorio-Alunos-Aprovados)
+
+-[Emitir relatório de Alunos Reprovados](Emitir-Relatorio-Alunos-Reprovados)
+
+-[Emitir relatório de Professores](Emitir-Relatorio-Professores)
+
+-[Emitir relatório de Disciplinas](Emitir-Relatorio-Disciplinas)
