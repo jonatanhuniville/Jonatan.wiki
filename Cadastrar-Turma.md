@@ -27,7 +27,7 @@ Alternativa ao passo 5.
 
 ### ESTRUTURA DE DADOS
 
-1. Nome da turma
+1. Número da turma
 2. Professor
 3. Graduação da turma
 4. Sala
