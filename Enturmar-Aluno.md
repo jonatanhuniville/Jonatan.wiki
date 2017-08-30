@@ -31,7 +31,6 @@ Efetuar enturmação de aluno em alguma turma
 1. Aluno
 2. Turma
 3. Data e Hora
-4. Usuário
 
 ### REGRAS-DE-NEGOCIO
 1. R1 - Validar número máximo de alunos por turma
