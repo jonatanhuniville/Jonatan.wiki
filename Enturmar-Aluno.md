@@ -26,13 +26,6 @@ Efetuar enturmação de aluno em alguma turma
 13. Usuário seleciona opção "Finalizar"
 14. Sistema atualiza listagem de turmas com contadores
 
-
-### FLUXOS ALTERNATIVOS
-Alternativa ao passo X
-1. (Campo 1)
-2. (Campo 2)
-3. (Campo 3)
-
 ### ESTRUTURA DE DADOS
 **(Enturmação de Alunos)**
 1. Aluno
