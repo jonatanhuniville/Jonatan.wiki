@@ -24,6 +24,8 @@
 
 -[Marcar Avaliações](Marcar-Avaliações)
 
+-[Marcar Trabalhos](Marcar-Trabalhos)
+
 
  ## Financeiro
 -[Consultar Pendencia](Consultar-Pendencia)
