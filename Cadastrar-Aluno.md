@@ -2,7 +2,7 @@
 Efetuar o cadastro do aluno no sistema
 
 ### ATORES
-1. Secretária 
+1. Professor
 
 ### PRÉ-CONDIÇÕES
 
